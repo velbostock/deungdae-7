@@ -15,11 +15,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#141B24">
 <link rel="preload" href="assets/bg-paper.jpg" as="image">
+<link rel="preload" href="fonts/Fraunces-Italic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face {
   font-family: 'Pretendard';
   src: url(fonts/PretendardVariable.woff2) format('woff2');
   font-weight: 45 920; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Fraunces';
+  src: url(fonts/Fraunces-Italic.woff2) format('woff2');
+  font-weight: 100 900; font-style: italic; font-display: swap;
 }
 * { margin: 0; }
 html, body { height: 100%; background: #141B24; overflow: hidden; }
@@ -29,7 +35,7 @@ body { counter-reset: page; -webkit-font-smoothing: antialiased; -webkit-text-si
 body { font-family: 'Apple SD Gothic Neo', 'Pretendard', 'Malgun Gothic', sans-serif; color: #23303A; }
 
 section {
-  padding: 209px 127px 0 130px;
+  padding: 236px 127px 0 130px;
   background: #F1EDE4;
   color: #23303A;
   font-family: 'Apple SD Gothic Neo', 'Pretendard', 'Malgun Gothic', sans-serif;
@@ -37,10 +43,10 @@ section {
 }
 
 /* slide kinds */
-.hero { padding-top: 194px; }
-.intro { padding-top: 317px; }
-.needs { padding: 187px 96px 0 112px; }
-.center { padding-top: 194px; text-align: center; }
+.hero { padding-top: 200px; }
+.intro { padding-top: 296px; }
+.needs { padding: 176px 104px 0 112px; }
+.center { padding-top: 204px; text-align: center; }
 .sea-day { background: #AAC1CF; }
 .sea-dusk { background: #627D8E; }
 .night { background: #5E6F84; }
@@ -48,107 +54,131 @@ section {
 
 /* backdrop and pinned pictures */
 .bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
-.mark { position: absolute; left: 1728px; top: 60px; width: 89px; height: 120px; object-fit: contain; }
+.mark { position: absolute; left: 1728px; top: 56px; width: 89px; height: 120px; object-fit: contain; }
 .deco { position: absolute; object-fit: contain; }
 
 /* running header */
 .eyebrow {
-  position: absolute; left: 130px; top: 79px; width: 1008px;
-  font-family: Georgia, serif; font-style: italic; font-size: 28px; line-height: 46px;
-  letter-spacing: 4px; color: #C9773F;
+  position: absolute; left: 130px; top: 70px; width: 1008px;
+  font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 34px; line-height: 48px;
+  letter-spacing: 0.5px; color: #C9773F;
 }
-.eyebrow-n { left: 112px; top: 72px; }
+.eyebrow-n { left: 112px; top: 64px; }
 .sub {
-  position: absolute; left: 130px; top: 127px; width: 1008px;
-  font-size: 28px; font-weight: 600; line-height: 46px; letter-spacing: 4px; color: #8A9BA8;
+  position: absolute; left: 130px; top: 122px; width: 1008px;
+  font-size: 28px; font-weight: 600; line-height: 46px; letter-spacing: 2px; color: #8A9BA8;
+}
+.rule {
+  position: absolute; left: 130px; top: 196px; width: 1663px; height: 0; margin: 0;
+  border-width: 2px 0 0 0; border-style: solid; border-color: #DDD6C9;
 }
 
 /* footer band */
 .foot {
   position: absolute; left: 130px; bottom: 64px; width: 720px; text-align: left;
-  font-size: 24px; font-weight: 300; line-height: 32px; letter-spacing: 4px; color: #8A9BA8;
+  font-size: 24px; font-weight: 400; line-height: 32px; letter-spacing: 3px; color: #8A9BA8;
 }
 .pg {
-  position: absolute; left: 1718px; bottom: 64px; width: 72px; height: 32px;
-  text-align: right; font-size: 24px; font-weight: 300; line-height: 32px; color: #8A9BA8;
+  position: absolute; left: 1693px; bottom: 64px; width: 100px; height: 32px; text-align: right;
+  font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 28px; line-height: 32px; color: #8A9BA8;
 }
 .pg::after { content: counter(page); }
 .src {
   position: absolute; left: 112px; bottom: 64px; width: 1600px;
-  font-size: 24px; font-weight: 300; line-height: 32px; color: #8A9BA8;
+  font-size: 24px; font-weight: 400; line-height: 32px; color: #8A9BA8;
 }
 .lt { color: #D7DEE3; }
 
 /* section title slides */
 .eyebrow-lg {
-  font-family: Georgia, serif; font-style: italic; font-size: 36px; line-height: 58px;
-  letter-spacing: 6px; color: #C9773F;
+  font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 46px; line-height: 64px;
+  letter-spacing: 0.5px; color: #C9773F;
 }
-.title-xl { font-size: 160px; font-weight: 800; line-height: 209px; letter-spacing: 12px; color: #23303A; }
-.title-lg { font-size: 144px; font-weight: 800; line-height: 173px; letter-spacing: 8px; color: #23303A; }
-.lede { margin-top: 28px; font-size: 44px; font-weight: 600; line-height: 72px; color: #4C6B80; }
+.title-xl { font-size: 184px; font-weight: 800; line-height: 220px; letter-spacing: -5px; color: #23303A; }
+.title-lg { font-size: 152px; font-weight: 800; line-height: 172px; letter-spacing: -4px; color: #23303A; }
+.lede { margin-top: 32px; font-size: 44px; font-weight: 500; line-height: 64px; letter-spacing: -0.5px; color: #4C6B80; }
 .peach { color: #F3D2B3; }
 .white { color: #FFFFFF; }
-.c1 { font-size: 64px; font-weight: 400; line-height: 115px; color: #FFFFFF; }
-.c2 { font-size: 104px; font-weight: 800; line-height: 173px; letter-spacing: 4px; color: #FFFFFF; }
+.c1 { font-size: 60px; font-weight: 400; line-height: 100px; letter-spacing: -0.5px; color: #FFFFFF; }
+.c2 { font-size: 112px; font-weight: 800; line-height: 160px; letter-spacing: -3px; color: #FFFFFF; }
 
 /* numbered questions */
-.qs { display: flex; flex-direction: column; gap: 21px; }
-.q { display: flex; align-items: center; min-height: 101px; }
-.q-top { align-items: flex-start; min-height: 0; }
+.qs { display: flex; flex-direction: column; }
+.q { display: flex; align-items: center; min-height: 128px; }
+.q-sm { min-height: 104px; }
+.q-xl { min-height: 212px; }
+.q-top { align-items: flex-start; min-height: 0; padding: 17px 0; }
+.q-line { border-width: 2px 0 0 0; border-style: solid; border-color: #DDD6C9; }
 .num {
-  flex-shrink: 0; width: 122px;
-  font-family: Georgia, serif; font-size: 44px; line-height: 1.3; color: #C9773F;
+  flex-shrink: 0; width: 150px;
+  font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 60px; line-height: 72px; color: #C9773F;
 }
-.num-sm { font-size: 40px; line-height: 62px; }
-.qt { font-size: 54px; font-weight: 600; line-height: 1.3; color: #23303A; }
-.s56 { font-size: 56px; }
-.s50 { font-size: 50px; }
-.s44 { font-size: 44px; line-height: 62px; }
-.qd { font-size: 38px; font-weight: 400; line-height: 57px; color: #4C6B80; }
-.lead { font-size: 60px; font-weight: 600; line-height: 130px; color: #23303A; }
+.num-sm { width: 122px; font-size: 44px; line-height: 58px; }
+.qt { font-size: 56px; font-weight: 600; line-height: 74px; letter-spacing: -1px; color: #23303A; }
+.s60 { font-size: 60px; line-height: 82px; }
+.s50 { font-size: 50px; line-height: 66px; }
+.s42 { font-size: 42px; line-height: 58px; letter-spacing: -0.5px; }
+.qd { font-size: 36px; font-weight: 400; line-height: 52px; color: #4C6B80; }
+.lead { font-size: 60px; font-weight: 700; line-height: 96px; letter-spacing: -1px; color: #23303A; }
 
-/* boxes */
-.note { margin-top: 65px; padding: 60px 64px; background: #DDE6EC; }
-.note-t { font-size: 56px; font-weight: 800; line-height: 1.3; color: #23303A; }
-.note-s { font-size: 44px; font-weight: 400; line-height: 1.3; color: #4C6B80; }
+/* panels */
+.note { margin-top: 40px; padding: 44px 56px; border-radius: 24px; background: #DDE6EC; }
+.note-t { font-size: 54px; font-weight: 800; line-height: 72px; letter-spacing: -1px; color: #23303A; }
+.note-s { margin-top: 6px; font-size: 40px; font-weight: 400; line-height: 54px; color: #4C6B80; }
 
-.ex { display: flex; align-items: flex-start; padding: 44px 57px; background: #DDE6EC; }
+.ex { display: flex; align-items: flex-start; padding: 48px 60px; border-radius: 24px; background: #DDE6EC; }
 .ex-tag {
-  flex-shrink: 0; width: 108px;
-  font-family: Georgia, serif; font-style: italic; font-size: 36px; line-height: 72px; color: #C9773F;
+  flex-shrink: 0; width: 112px;
+  font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 40px; line-height: 72px; color: #C9773F;
 }
-.ex-line { font-size: 48px; font-weight: 600; line-height: 72px; color: #23303A; }
-.ex-sm { box-sizing: border-box; width: 922px; margin-left: 122px; padding: 24px 36px; }
-.ex-tag-sm { width: 94px; font-size: 30px; line-height: 63px; }
-.ex-line-sm { font-size: 42px; line-height: 63px; }
+.ex-line { font-size: 48px; font-weight: 600; line-height: 72px; letter-spacing: -0.5px; color: #23303A; }
+.ex-sm { box-sizing: border-box; width: 960px; margin-left: 150px; padding: 24px 40px; }
+.ex-tag-sm { width: 92px; font-size: 32px; line-height: 60px; }
+.ex-line-sm { font-size: 40px; line-height: 60px; }
 
-.board { margin-top: 43px; height: 576px; background: #FFFFFF; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.07); }
+.board { margin-top: 36px; height: 556px; border-radius: 24px; background: #FFFFFF; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.07); }
 
-.guide { margin-top: 65px; padding: 54px 64px; background: #4C6B80; }
-.guide-t { font-size: 46px; font-weight: 800; line-height: 69px; color: #FFFFFF; }
-.guide-l { font-size: 46px; font-weight: 600; line-height: 69px; color: #FFFFFF; }
+.guide { margin-top: 44px; padding: 50px 64px; border-radius: 24px; background: #4C6B80; }
+.guide-t { font-size: 46px; font-weight: 800; line-height: 68px; letter-spacing: -0.5px; color: #FFFFFF; }
+.guide-l { font-size: 44px; font-weight: 500; line-height: 68px; letter-spacing: -0.5px; color: #FFFFFF; }
 .guide-ex { display: flex; align-items: flex-start; margin-top: 24px; }
-.guide-tag { flex-shrink: 0; width: 70px; font-size: 38px; font-weight: 400; line-height: 57px; color: #F3D2B3; }
-.guide-x { font-size: 38px; font-weight: 400; line-height: 57px; color: #F3D2B3; }
+.guide-tag {
+  flex-shrink: 0; width: 76px;
+  font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 38px; line-height: 56px; color: #F3D2B3;
+}
+.guide-x { font-size: 36px; font-weight: 400; line-height: 56px; color: #F3D2B3; }
 
 /* fill-in-the-blank sentences */
 .fill {
   display: grid; grid-template-columns: auto 432fr auto 662fr auto;
-  column-gap: 14px; row-gap: 22px; align-items: end;
+  column-gap: 20px; row-gap: 16px; align-items: end;
 }
-.fw { font-size: 88px; font-weight: 800; line-height: 144px; color: #23303A; }
-.blank { height: 0; margin-bottom: 3px; border-bottom: 4px solid #4C6B80; }
-.hint { font-size: 40px; font-weight: 600; line-height: 52px; text-align: center; color: #C9773F; }
+.fw { font-size: 96px; font-weight: 800; line-height: 140px; letter-spacing: -2px; color: #23303A; }
+.blank { height: 0; margin-bottom: 12px; border-bottom: 4px solid #4C6B80; }
+.hint { font-size: 36px; font-weight: 600; line-height: 48px; text-align: center; color: #C9773F; }
 
-.fill2 { display: flex; align-items: flex-end; gap: 10px; min-height: 101px; }
-.fw2 { flex-shrink: 0; font-size: 56px; font-weight: 800; line-height: 101px; color: #23303A; }
-.blank2 { flex-grow: 1; height: 0; margin-bottom: 14px; border-bottom: 2px solid #4C6B80; }
+.fill2 { display: flex; align-items: flex-end; gap: 14px; min-height: 104px; }
+.fw2 { flex-shrink: 0; font-size: 58px; font-weight: 800; line-height: 104px; letter-spacing: -1px; color: #23303A; }
+.blank2 { flex-grow: 1; height: 0; margin-bottom: 18px; border-bottom: 3px solid #4C6B80; }
 
-/* needs list */
-.need { font-size: 42px; font-weight: 600; line-height: 66px; color: #23303A; }
+/* needs: one chip per word, three tinted groups */
+.chips { display: flex; flex-wrap: wrap; row-gap: 14px; column-gap: 8px; }
+.chips-gap { margin-top: 44px; }
+.chip {
+  padding: 6px 17px; border-radius: 28px; border: 2px solid #E0D8CA; background: #FBF8F2;
+  font-size: 30px; font-weight: 500; line-height: 40px; color: #23303A;
+}
+.chip-b { border: 2px solid #C7D5DE; background: #DDE6EC; }
+.chip-c { border: 2px solid #ECCDB0; background: #F8E4D1; }
 
 
+
+/* ---------- site-only type refinements ---------- */
+.eyebrow, .eyebrow-lg, .ex-tag, .guide-tag, .pg { font-weight: 400; font-optical-sizing: auto; }
+.num { font-weight: 300; }
+.qt, .need, .lead, .lede, .ex-line, .note-t, .note-s, .guide-t, .guide-l, .guide-x, .c1, .c2, .fw, .fw2, .src, .chip {
+  white-space: nowrap;
+}
 
 /* ---------- stage ---------- */
 #stage {
@@ -163,23 +193,70 @@ section {
 }
 /* backdrops sit under the slide's text, as they do in the deck */
 #stage .bg, #stage .deco { z-index: -1; }
-#stage > section.is-active { visibility: visible; }
+#stage > section.is-leaving { visibility: visible; z-index: 1; }
+#stage > section.is-active { visibility: visible; z-index: 2; animation: slide-in 0.5s ease both; }
+#stage.no-anim > section.is-active { animation: none; }
+@keyframes slide-in { from { opacity: 0; } to { opacity: 1; } }
 #stage aside { display: none; }
 #stage img { -webkit-user-drag: none; user-select: none; }
 #stage p, #stage h1, #stage h2 { user-select: none; }
-.qt, .need, .lead, .lede, .ex-line, .note-t, .note-s, .guide-t, .guide-l, .guide-x, .c1, .c2, .fw, .fw2, .src {
-  white-space: nowrap;
-}
 
 /* ---------- click steps: wipe from top, 0.5 s, as in the original deck ---------- */
-.fragment { clip-path: inset(0 -64px 100% -64px); }
+.fragment { opacity: 1; transform: none; transition: none; clip-path: inset(0 -64px 100% -64px); }
 .fragment.visible {
   clip-path: inset(-64px -64px -64px -64px);
   transition: clip-path 0.5s linear;
 }
 #stage.no-anim .fragment { transition: none; }
+
+/* ---------- arrival motion ---------- */
+@keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.is-active .eyebrow-lg { animation: rise 0.9s 0.18s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.is-active .title-xl, .is-active .title-lg { animation: rise 1s 0.3s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.is-active .lede { animation: rise 1s 0.48s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.is-active .c1 { animation: rise 0.9s 0.18s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.is-active .c2 { animation: rise 1s 0.34s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.is-active .chips { animation: rise 0.7s 0.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.is-active .chips.chips-gap { animation-delay: 0.22s; }
+.is-active .chips.chips-gap ~ .chips.chips-gap { animation-delay: 0.34s; }
+.is-active .lead, .is-active .fill, .is-active .fill2 { animation: rise 0.8s 0.12s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.is-active .fill2 ~ .fill2 { animation-delay: 0.22s; }
+.is-active .board, .is-active .guide { animation: rise 0.9s 0.3s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+#how-we-share.is-active .q { animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+#how-we-share.is-active .q:nth-child(1) { animation-delay: 0.10s; }
+#how-we-share.is-active .q:nth-child(2) { animation-delay: 0.18s; }
+#how-we-share.is-active .q:nth-child(3) { animation-delay: 0.26s; }
+#how-we-share.is-active .q:nth-child(4) { animation-delay: 0.34s; }
+#how-we-share.is-active .q:nth-child(5) { animation-delay: 0.42s; }
+
+/* the sun comes up from behind the horizon */
+@keyframes sunrise {
+  from { transform: translateY(150px); clip-path: inset(0 0 176px 0); opacity: 0.35; }
+  to { transform: translateY(0); clip-path: inset(0 0 26px 0); opacity: 1; }
+}
+.is-active .sun { animation: sunrise 2.6s 0.3s cubic-bezier(0.16, 0.8, 0.24, 1) both; }
+
+/* stars, drawings and the lighthouse keep gently alive */
+@keyframes twinkle { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.86); } }
+.is-active .star { animation: twinkle 4.4s ease-in-out infinite; }
+.is-active .star-b { animation-duration: 3.4s; animation-delay: -1.3s; }
+.is-active .star-c { animation-duration: 3.9s; animation-delay: -2.4s; }
+.is-active .isle { animation: fade 1.8s 0.4s ease both; }
+@keyframes wobble { 0%, 100% { transform: rotate(-1.6deg); } 50% { transform: rotate(1.6deg) translateY(-6px); } }
+.is-active .wobble { transform-origin: 50% 90%; animation: wobble 5.5s ease-in-out infinite; }
+@keyframes breathe { 0%, 100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.035) rotate(2deg); } }
+.is-active .breathe { animation: breathe 7s ease-in-out infinite; }
+@keyframes beacon { 0%, 100% { opacity: 0.25; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.12); } }
+#closing::after {
+  content: ''; position: absolute; left: 1372px; top: 102px; width: 520px; height: 520px;
+  background: radial-gradient(circle, rgba(255, 240, 205, 0.6) 0%, rgba(255, 240, 205, 0.2) 26%, rgba(255, 240, 205, 0) 62%);
+  mix-blend-mode: screen; pointer-events: none;
+}
+#closing.is-active::after { animation: beacon 3.8s ease-in-out infinite; }
+
 @media (prefers-reduced-motion: reduce) {
-  .fragment.visible { transition: none; }
+  #stage > section, #stage > section *, #stage > section::after { animation: none !important; transition: none !important; }
 }
 
 /* ---------- controls ---------- */
@@ -208,15 +285,16 @@ body.ui-on #bar { opacity: 1; }
 </head>
 <body>
 <main id="stage" class="no-anim">
-<section id="reflection" lang="ko" style="padding-top:252px">
+<section id="reflection" lang="ko">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <img class="mark" src="assets/lighthouse.png" alt="등대">
 <p class="eyebrow" lang="en">Reflection</p>
 <h2 class="sub">돌아보기</h2>
+<hr class="rule">
 <div class="qs">
 <div class="q fragment" data-fragment-index="1"><p class="num">01</p><p class="qt">등대학교에서 가장 마음에 남는, 좋았던 순간 3가지</p></div>
-<div class="q fragment" data-fragment-index="2"><p class="num">02</p><p class="qt">그때 느낀 감정들이 무엇이었는지 각 장면별로 적어보자.</p></div>
-<div class="q fragment" data-fragment-index="3"><p class="num">03</p><p class="qt">그 순간에 채워진 욕구(가치)를 찾아보자.</p></div>
+<div class="q q-line fragment" data-fragment-index="2"><p class="num">02</p><p class="qt">그때 느낀 감정들이 무엇이었는지 각 장면별로 적어보자.</p></div>
+<div class="q q-line fragment" data-fragment-index="3"><p class="num">03</p><p class="qt">그 순간에 채워진 욕구(가치)를 찾아보자.</p></div>
 </div>
 <div class="note fragment" data-fragment-index="4">
 <p class="note-t">나에 대한 발견이 있다면?</p>
@@ -228,62 +306,265 @@ body.ui-on #bar { opacity: 1; }
 <section id="needs-1" class="needs" lang="ko">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <h2 class="eyebrow eyebrow-n" lang="en">Needs</h2>
-<p class="need">기여, 능력, 도전, 명료함, 발견, 기념, 깨달음,인생예찬(축하, 애도), 자극, 중요성,</p>
-<p class="need">주관을 가짐(자신만의 견해나 사상), 참여, 회복, 효능감, 희망,진실, 성실성,</p>
-<p class="need">존재감, 일치, 개성,자기존중, 비전, 꿈,아름다움, 평탄함, 홀가분함, 여유,</p>
-<p class="need">평등, 조화, 질서, 평화, 영적 교감, 영성, 성취, 배움, 생산, 성장, 창조성, 치유,</p>
-<p class="need">숙달, 전문성, 목표, 가르침, 자각, 자기표현, 쾌락, 흥분, 즐거움, 재미, 유머</p>
-<p class="need">친밀한 관계, 유대, 소통, 연결, 배려, 존중, 상호성, 공감, 이해, 수용, 지지, 협력, 도움,</p>
-<p class="need">감사, 인정, 승인, 사랑, 애정, 관심, 호감, 우정, 가까움, 나눔, 소속감, 공동체,</p>
-<p class="need">안도, 위안, 신뢰, 확신, 정서적 안전, 자기 보호, 일관성, 안정성, 정직, 진실, 예측가능성</p>
-<p class="need">공기, 음식, 물, 주거, 휴식, 수면, 안전, 신체적 접촉(스킨쉽),성적 표현,</p>
-<p class="need">따뜻함, 부드러움, 편안함, 돌봄을 받음, 보호받음, 의존(생존과 안전), 애착 형성,</p>
-<p class="need">자유로운 움직임(이동), 운동, 혼자만의 시간과 공간, 자기돌봄</p>
+<div class="chips">
+<p class="chip">기여</p>
+<p class="chip">능력</p>
+<p class="chip">도전</p>
+<p class="chip">명료함</p>
+<p class="chip">발견</p>
+<p class="chip">기념</p>
+<p class="chip">깨달음</p>
+<p class="chip">인생예찬(축하, 애도)</p>
+<p class="chip">자극</p>
+<p class="chip">중요성</p>
+<p class="chip">주관을 가짐(자신만의 견해나 사상)</p>
+<p class="chip">참여</p>
+<p class="chip">회복</p>
+<p class="chip">효능감</p>
+<p class="chip">희망</p>
+<p class="chip">진실</p>
+<p class="chip">성실성</p>
+<p class="chip">존재감</p>
+<p class="chip">일치</p>
+<p class="chip">개성</p>
+<p class="chip">자기존중</p>
+<p class="chip">비전</p>
+<p class="chip">꿈</p>
+<p class="chip">아름다움</p>
+<p class="chip">평탄함</p>
+<p class="chip">홀가분함</p>
+<p class="chip">여유</p>
+<p class="chip">평등</p>
+<p class="chip">조화</p>
+<p class="chip">질서</p>
+<p class="chip">평화</p>
+<p class="chip">영적 교감</p>
+<p class="chip">영성</p>
+<p class="chip">성취</p>
+<p class="chip">배움</p>
+<p class="chip">생산</p>
+<p class="chip">성장</p>
+<p class="chip">창조성</p>
+<p class="chip">치유</p>
+<p class="chip">숙달</p>
+<p class="chip">전문성</p>
+<p class="chip">목표</p>
+<p class="chip">가르침</p>
+<p class="chip">자각</p>
+<p class="chip">자기표현</p>
+<p class="chip">쾌락</p>
+<p class="chip">흥분</p>
+<p class="chip">즐거움</p>
+<p class="chip">재미</p>
+<p class="chip">유머</p>
+</div>
+<div class="chips chips-gap">
+<p class="chip chip-b">친밀한 관계</p>
+<p class="chip chip-b">유대</p>
+<p class="chip chip-b">소통</p>
+<p class="chip chip-b">연결</p>
+<p class="chip chip-b">배려</p>
+<p class="chip chip-b">존중</p>
+<p class="chip chip-b">상호성</p>
+<p class="chip chip-b">공감</p>
+<p class="chip chip-b">이해</p>
+<p class="chip chip-b">수용</p>
+<p class="chip chip-b">지지</p>
+<p class="chip chip-b">협력</p>
+<p class="chip chip-b">도움</p>
+<p class="chip chip-b">감사</p>
+<p class="chip chip-b">인정</p>
+<p class="chip chip-b">승인</p>
+<p class="chip chip-b">사랑</p>
+<p class="chip chip-b">애정</p>
+<p class="chip chip-b">관심</p>
+<p class="chip chip-b">호감</p>
+<p class="chip chip-b">우정</p>
+<p class="chip chip-b">가까움</p>
+<p class="chip chip-b">나눔</p>
+<p class="chip chip-b">소속감</p>
+<p class="chip chip-b">공동체</p>
+<p class="chip chip-b">안도</p>
+<p class="chip chip-b">위안</p>
+<p class="chip chip-b">신뢰</p>
+<p class="chip chip-b">확신</p>
+<p class="chip chip-b">정서적 안전</p>
+<p class="chip chip-b">자기 보호</p>
+<p class="chip chip-b">일관성</p>
+<p class="chip chip-b">안정성</p>
+<p class="chip chip-b">정직</p>
+<p class="chip chip-b">진실</p>
+<p class="chip chip-b">예측가능성</p>
+</div>
+<div class="chips chips-gap">
+<p class="chip chip-c">공기</p>
+<p class="chip chip-c">음식</p>
+<p class="chip chip-c">물</p>
+<p class="chip chip-c">주거</p>
+<p class="chip chip-c">휴식</p>
+<p class="chip chip-c">수면</p>
+<p class="chip chip-c">안전</p>
+<p class="chip chip-c">신체적 접촉(스킨쉽)</p>
+<p class="chip chip-c">성적 표현</p>
+<p class="chip chip-c">따뜻함</p>
+<p class="chip chip-c">부드러움</p>
+<p class="chip chip-c">편안함</p>
+<p class="chip chip-c">돌봄을 받음</p>
+<p class="chip chip-c">보호받음</p>
+<p class="chip chip-c">의존(생존과 안전)</p>
+<p class="chip chip-c">애착 형성</p>
+<p class="chip chip-c">자유로운 움직임(이동)</p>
+<p class="chip chip-c">운동</p>
+<p class="chip chip-c">혼자만의 시간과 공간</p>
+<p class="chip chip-c">자기돌봄</p>
+</div>
 <p class="src">※ 감정과 욕구 목록은 한국NVC센터(https://www.krnvc.org)에서 만든 감정욕구 카드에서 참고 및 발췌</p>
 </section>
 <section id="moving-forward" class="hero sea-day" lang="ko">
 <img class="bg" src="assets/bg-sea-day.jpg" alt="">
-<img class="deco" src="assets/sun.png" alt="떠오르는 해" style="left:1109px;top:360px;width:619px;height:341px">
+<img class="deco sun" src="assets/sun.png" alt="떠오르는 해" style="left:1109px;top:360px;width:619px;height:341px">
 <p class="eyebrow-lg" lang="en">Moving forward</p>
 <h1 class="title-xl">나아감</h1>
 </section>
 <section id="values" class="hero sea-dusk" lang="ko">
 <img class="bg" src="assets/bg-sea-dusk.jpg" alt="">
-<img class="deco" src="assets/star.png" alt="" style="left:1483px;top:130px;width:202px;height:202px">
+<img class="deco star star-a" src="assets/star.png" alt="" style="left:1483px;top:130px;width:202px;height:202px">
 <p class="eyebrow-lg peach" lang="en">Values</p>
 <h1 class="title-xl white">가치</h1>
 </section>
 <section id="needs-2" class="needs" lang="ko">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <h2 class="eyebrow eyebrow-n" lang="en">Needs</h2>
-<p class="need">기여, 능력, 도전, 명료함, 발견, 기념, 깨달음,인생예찬(축하, 애도), 자극, 중요성,</p>
-<p class="need">주관을 가짐(자신만의 견해나 사상), 참여, 회복, 효능감, 희망,진실, 성실성,</p>
-<p class="need">존재감, 일치, 개성,자기존중, 비전, 꿈,아름다움, 평탄함, 홀가분함, 여유,</p>
-<p class="need">평등, 조화, 질서, 평화, 영적 교감, 영성, 성취, 배움, 생산, 성장, 창조성, 치유,</p>
-<p class="need">숙달, 전문성, 목표, 가르침, 자각, 자기표현, 쾌락, 흥분, 즐거움, 재미, 유머</p>
-<p class="need">친밀한 관계, 유대, 소통, 연결, 배려, 존중, 상호성, 공감, 이해, 수용, 지지, 협력, 도움,</p>
-<p class="need">감사, 인정, 승인, 사랑, 애정, 관심, 호감, 우정, 가까움, 나눔, 소속감, 공동체,</p>
-<p class="need">안도, 위안, 신뢰, 확신, 정서적 안전, 자기 보호, 일관성, 안정성, 정직, 진실, 예측가능성</p>
-<p class="need">공기, 음식, 물, 주거, 휴식, 수면, 안전, 신체적 접촉(스킨쉽),성적 표현,</p>
-<p class="need">따뜻함, 부드러움, 편안함, 돌봄을 받음, 보호받음, 의존(생존과 안전), 애착 형성,</p>
-<p class="need">자유로운 움직임(이동), 운동, 혼자만의 시간과 공간, 자기돌봄</p>
+<div class="chips">
+<p class="chip">기여</p>
+<p class="chip">능력</p>
+<p class="chip">도전</p>
+<p class="chip">명료함</p>
+<p class="chip">발견</p>
+<p class="chip">기념</p>
+<p class="chip">깨달음</p>
+<p class="chip">인생예찬(축하, 애도)</p>
+<p class="chip">자극</p>
+<p class="chip">중요성</p>
+<p class="chip">주관을 가짐(자신만의 견해나 사상)</p>
+<p class="chip">참여</p>
+<p class="chip">회복</p>
+<p class="chip">효능감</p>
+<p class="chip">희망</p>
+<p class="chip">진실</p>
+<p class="chip">성실성</p>
+<p class="chip">존재감</p>
+<p class="chip">일치</p>
+<p class="chip">개성</p>
+<p class="chip">자기존중</p>
+<p class="chip">비전</p>
+<p class="chip">꿈</p>
+<p class="chip">아름다움</p>
+<p class="chip">평탄함</p>
+<p class="chip">홀가분함</p>
+<p class="chip">여유</p>
+<p class="chip">평등</p>
+<p class="chip">조화</p>
+<p class="chip">질서</p>
+<p class="chip">평화</p>
+<p class="chip">영적 교감</p>
+<p class="chip">영성</p>
+<p class="chip">성취</p>
+<p class="chip">배움</p>
+<p class="chip">생산</p>
+<p class="chip">성장</p>
+<p class="chip">창조성</p>
+<p class="chip">치유</p>
+<p class="chip">숙달</p>
+<p class="chip">전문성</p>
+<p class="chip">목표</p>
+<p class="chip">가르침</p>
+<p class="chip">자각</p>
+<p class="chip">자기표현</p>
+<p class="chip">쾌락</p>
+<p class="chip">흥분</p>
+<p class="chip">즐거움</p>
+<p class="chip">재미</p>
+<p class="chip">유머</p>
+</div>
+<div class="chips chips-gap">
+<p class="chip chip-b">친밀한 관계</p>
+<p class="chip chip-b">유대</p>
+<p class="chip chip-b">소통</p>
+<p class="chip chip-b">연결</p>
+<p class="chip chip-b">배려</p>
+<p class="chip chip-b">존중</p>
+<p class="chip chip-b">상호성</p>
+<p class="chip chip-b">공감</p>
+<p class="chip chip-b">이해</p>
+<p class="chip chip-b">수용</p>
+<p class="chip chip-b">지지</p>
+<p class="chip chip-b">협력</p>
+<p class="chip chip-b">도움</p>
+<p class="chip chip-b">감사</p>
+<p class="chip chip-b">인정</p>
+<p class="chip chip-b">승인</p>
+<p class="chip chip-b">사랑</p>
+<p class="chip chip-b">애정</p>
+<p class="chip chip-b">관심</p>
+<p class="chip chip-b">호감</p>
+<p class="chip chip-b">우정</p>
+<p class="chip chip-b">가까움</p>
+<p class="chip chip-b">나눔</p>
+<p class="chip chip-b">소속감</p>
+<p class="chip chip-b">공동체</p>
+<p class="chip chip-b">안도</p>
+<p class="chip chip-b">위안</p>
+<p class="chip chip-b">신뢰</p>
+<p class="chip chip-b">확신</p>
+<p class="chip chip-b">정서적 안전</p>
+<p class="chip chip-b">자기 보호</p>
+<p class="chip chip-b">일관성</p>
+<p class="chip chip-b">안정성</p>
+<p class="chip chip-b">정직</p>
+<p class="chip chip-b">진실</p>
+<p class="chip chip-b">예측가능성</p>
+</div>
+<div class="chips chips-gap">
+<p class="chip chip-c">공기</p>
+<p class="chip chip-c">음식</p>
+<p class="chip chip-c">물</p>
+<p class="chip chip-c">주거</p>
+<p class="chip chip-c">휴식</p>
+<p class="chip chip-c">수면</p>
+<p class="chip chip-c">안전</p>
+<p class="chip chip-c">신체적 접촉(스킨쉽)</p>
+<p class="chip chip-c">성적 표현</p>
+<p class="chip chip-c">따뜻함</p>
+<p class="chip chip-c">부드러움</p>
+<p class="chip chip-c">편안함</p>
+<p class="chip chip-c">돌봄을 받음</p>
+<p class="chip chip-c">보호받음</p>
+<p class="chip chip-c">의존(생존과 안전)</p>
+<p class="chip chip-c">애착 형성</p>
+<p class="chip chip-c">자유로운 움직임(이동)</p>
+<p class="chip chip-c">운동</p>
+<p class="chip chip-c">혼자만의 시간과 공간</p>
+<p class="chip chip-c">자기돌봄</p>
+</div>
 <p class="src">※ 감정과 욕구 목록은 한국NVC센터(https://www.krnvc.org)에서 만든 감정욕구 카드에서 참고 및 발췌</p>
 </section>
 <section id="north-star-make" class="center sea-dusk" lang="ko">
 <img class="bg" src="assets/bg-sea-dusk.jpg" alt="">
-<img class="deco" src="assets/star.png" alt="북극성" style="left:874px;top:36px;width:173px;height:173px">
-<img class="deco" src="assets/star.png" alt="" style="left:562px;top:122px;width:60px;height:60px">
-<img class="deco" src="assets/star.png" alt="" style="left:1310px;top:86px;width:52px;height:52px">
+<img class="deco star star-a" src="assets/star.png" alt="북극성" style="left:874px;top:36px;width:173px;height:173px">
+<img class="deco star star-b" src="assets/star.png" alt="" style="left:562px;top:122px;width:60px;height:60px">
+<img class="deco star star-c" src="assets/star.png" alt="" style="left:1310px;top:86px;width:52px;height:52px">
 <p class="c1">중요한 가치 키워드를 토대로</p>
 <h1 class="c2">정체성을 담은 북극성을 만들어보자</h1>
 <p class="foot lt">등대학교 7기 · 바다의 빛</p>
 <div class="pg lt"></div>
 </section>
-<section id="metaphor" lang="ko" style="padding-top:295px">
+<section id="metaphor" lang="ko" style="padding-top:262px">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <img class="mark" src="assets/lighthouse.png" alt="등대">
 <p class="eyebrow" lang="en">Metaphor</p>
 <h2 class="sub">나를 한 문장으로</h2>
+<hr class="rule">
 <div class="fill">
 <p class="fw">나는</p>
 <div class="blank"></div>
@@ -293,7 +574,7 @@ body.ui-on #bar { opacity: 1; }
 <p class="hint" style="grid-column:2;grid-row:2">영향력</p>
 <p class="hint" style="grid-column:4;grid-row:2">은유, 비유</p>
 </div>
-<div class="ex fragment" data-fragment-index="1" style="margin-top:99px;padding-top:50px;padding-bottom:50px">
+<div class="ex fragment" data-fragment-index="1" style="margin-top:84px">
 <p class="ex-tag" lang="en">ex.</p>
 <div>
 <p class="ex-line">자신의 아름다운 바다로 흐르도록 돕는 강물이다.</p>
@@ -306,22 +587,23 @@ body.ui-on #bar { opacity: 1; }
 </section>
 <section id="goal" class="hero night" lang="ko">
 <img class="bg" src="assets/bg-night.jpg" alt="">
-<img class="deco" src="assets/star.png" alt="북극성" style="left:1548px;top:79px;width:187px;height:187px">
-<img class="deco" src="assets/star.png" alt="" style="left:1195px;top:180px;width:60px;height:60px">
-<img class="deco" src="assets/star.png" alt="" style="left:1757px;top:274px;width:46px;height:46px">
-<img class="deco" src="assets/island.webp" alt="가야 할 섬" style="left:1238px;top:527px;width:518px;height:127px">
+<img class="deco star star-a" src="assets/star.png" alt="북극성" style="left:1548px;top:79px;width:187px;height:187px">
+<img class="deco star star-b" src="assets/star.png" alt="" style="left:1195px;top:180px;width:60px;height:60px">
+<img class="deco star star-c" src="assets/star.png" alt="" style="left:1757px;top:274px;width:46px;height:46px">
+<img class="deco isle" src="assets/island.webp" alt="가야 할 섬" style="left:1238px;top:527px;width:518px;height:127px">
 <p class="eyebrow-lg peach" lang="en">North star</p>
 <h1 class="title-xl white">목표</h1>
 </section>
-<section id="goal-questions" lang="ko" style="padding-top:245px;padding-right:84px">
+<section id="goal-questions" lang="ko">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <img class="mark" src="assets/lighthouse.png" alt="등대">
 <p class="eyebrow" lang="en">North star</p>
 <h2 class="sub">목표</h2>
-<div class="qs" style="gap:79px">
-<div class="q fragment" data-fragment-index="1" style="min-height:151px"><p class="num">01</p><p class="qt s56">27년, 꼭 이루고 싶은 목표는 뭐야?</p></div>
-<div class="q fragment" data-fragment-index="2" style="min-height:151px"><p class="num">02</p><p class="qt s56">그건 내가 추구하는 가치, 북극성과는 어떻게 연결돼?</p></div>
-<div class="q fragment" data-fragment-index="3" style="min-height:151px"><p class="num">03</p><p class="qt s56">무엇을 보면 그 길로 잘 가고 있다는 것을 스스로 알아차릴 수 있을까?</p></div>
+<hr class="rule">
+<div class="qs">
+<div class="q q-xl fragment" data-fragment-index="1"><p class="num">01</p><p class="qt s60">27년, 꼭 이루고 싶은 목표는 뭐야?</p></div>
+<div class="q q-xl q-line fragment" data-fragment-index="2"><p class="num">02</p><p class="qt s60">그건 내가 추구하는 가치, 북극성과는 어떻게 연결돼?</p></div>
+<div class="q q-xl q-line fragment" data-fragment-index="3"><p class="num">03</p><p class="qt s60">무엇을 보면 그 길로 잘 가고 있다는 것을<br>스스로 알아차릴 수 있을까?</p></div>
 </div>
 <p class="foot">등대학교 7기 · 바다의 빛</p>
 <div class="pg"></div>
@@ -329,7 +611,7 @@ body.ui-on #bar { opacity: 1; }
 <section id="inner-critic" class="intro" lang="ko">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <img class="deco" src="assets/blob.webp" alt="" style="left:1094px;top:108px;width:713px;height:778px">
-<img class="deco" src="assets/critic.png" alt="내면의 방해꾼" style="left:1195px;top:166px;width:533px;height:658px">
+<img class="deco wobble" src="assets/critic.png" alt="내면의 방해꾼" style="left:1195px;top:166px;width:533px;height:658px">
 <p class="eyebrow-lg" lang="en">Inner critic</p>
 <h1 class="title-lg">내면의<br>방해꾼</h1>
 <p class="lede">변화를 가로막는 목소리, 어떤 말을 하나요?</p>
@@ -339,12 +621,13 @@ body.ui-on #bar { opacity: 1; }
 <section id="critic-questions" lang="ko">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <img class="mark" src="assets/lighthouse.png" alt="등대">
-<img class="deco" src="assets/critic.png" alt="내면의 방해꾼" style="left:1382px;top:410px;width:209px;height:258px">
+<img class="deco wobble" src="assets/critic.png" alt="내면의 방해꾼" style="left:1340px;top:446px;width:190px;height:235px">
 <p class="eyebrow" lang="en">Inner critic</p>
 <h2 class="sub">내면의 방해꾼</h2>
-<div class="qs" style="gap:10px">
-<div class="q fragment" data-fragment-index="1" style="min-height:98px"><p class="num">01</p><p class="qt s50">내면의 방해꾼이 하는 말들이 어떤 것들이 있나 적어보자.</p></div>
-<div class="q fragment" data-fragment-index="2" style="min-height:98px"><p class="num">02</p><p class="qt s50">그 중 가장 핵심적인 것을 짧고 간결하게 세 문장 정도로 정리해보자.</p></div>
+<hr class="rule">
+<div class="qs">
+<div class="q q-sm fragment" data-fragment-index="1"><p class="num">01</p><p class="qt s50">내면의 방해꾼이 하는 말들이 어떤 것들이 있나 적어보자.</p></div>
+<div class="q q-sm q-line fragment" data-fragment-index="2"><p class="num">02</p><p class="qt s50">그 중 가장 핵심적인 것을 짧고 간결하게 세 문장 정도로 정리해보자.</p></div>
 <div class="ex ex-sm fragment" data-fragment-index="2">
 <p class="ex-tag ex-tag-sm" lang="en">ex.</p>
 <div>
@@ -353,8 +636,8 @@ body.ui-on #bar { opacity: 1; }
 <p class="ex-line ex-line-sm">“꼭 튀어야 겠니? 적당히 해”</p>
 </div>
 </div>
-<div class="q fragment" data-fragment-index="3" style="min-height:98px;margin-top:33px"><p class="num">03</p><p class="qt s50">이 목소리의 캐릭터가 있다면 어떻게 생겼을까? 이름을 붙여보자.</p></div>
-<div class="q fragment" data-fragment-index="4" style="min-height:98px;margin-top:7px"><p class="num">04</p><p class="qt s50">이 목소리가 채우길 바라는 욕구는 뭘까?</p></div>
+<div class="q q-sm q-line fragment" data-fragment-index="3" style="margin-top:24px"><p class="num">03</p><p class="qt s50">이 목소리의 캐릭터가 있다면 어떻게 생겼을까? 이름을 붙여보자.</p></div>
+<div class="q q-sm q-line fragment" data-fragment-index="4"><p class="num">04</p><p class="qt s50">이 목소리가 채우길 바라는 욕구는 뭘까?</p></div>
 </div>
 <p class="foot">등대학교 7기 · 바다의 빛</p>
 <div class="pg"></div>
@@ -362,17 +645,118 @@ body.ui-on #bar { opacity: 1; }
 <section id="needs-3" class="needs" lang="ko">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <h2 class="eyebrow eyebrow-n" lang="en">Needs</h2>
-<p class="need">기여, 능력, 도전, 명료함, 발견, 기념, 깨달음,인생예찬(축하, 애도), 자극, 중요성,</p>
-<p class="need">주관을 가짐(자신만의 견해나 사상), 참여, 회복, 효능감, 희망,진실, 성실성,</p>
-<p class="need">존재감, 일치, 개성,자기존중, 비전, 꿈,아름다움, 평탄함, 홀가분함, 여유,</p>
-<p class="need">평등, 조화, 질서, 평화, 영적 교감, 영성, 성취, 배움, 생산, 성장, 창조성, 치유,</p>
-<p class="need">숙달, 전문성, 목표, 가르침, 자각, 자기표현, 쾌락, 흥분, 즐거움, 재미, 유머</p>
-<p class="need">친밀한 관계, 유대, 소통, 연결, 배려, 존중, 상호성, 공감, 이해, 수용, 지지, 협력, 도움,</p>
-<p class="need">감사, 인정, 승인, 사랑, 애정, 관심, 호감, 우정, 가까움, 나눔, 소속감, 공동체,</p>
-<p class="need">안도, 위안, 신뢰, 확신, 정서적 안전, 자기 보호, 일관성, 안정성, 정직, 진실, 예측가능성</p>
-<p class="need">공기, 음식, 물, 주거, 휴식, 수면, 안전, 신체적 접촉(스킨쉽),성적 표현,</p>
-<p class="need">따뜻함, 부드러움, 편안함, 돌봄을 받음, 보호받음, 의존(생존과 안전), 애착 형성,</p>
-<p class="need">자유로운 움직임(이동), 운동, 혼자만의 시간과 공간, 자기돌봄</p>
+<div class="chips">
+<p class="chip">기여</p>
+<p class="chip">능력</p>
+<p class="chip">도전</p>
+<p class="chip">명료함</p>
+<p class="chip">발견</p>
+<p class="chip">기념</p>
+<p class="chip">깨달음</p>
+<p class="chip">인생예찬(축하, 애도)</p>
+<p class="chip">자극</p>
+<p class="chip">중요성</p>
+<p class="chip">주관을 가짐(자신만의 견해나 사상)</p>
+<p class="chip">참여</p>
+<p class="chip">회복</p>
+<p class="chip">효능감</p>
+<p class="chip">희망</p>
+<p class="chip">진실</p>
+<p class="chip">성실성</p>
+<p class="chip">존재감</p>
+<p class="chip">일치</p>
+<p class="chip">개성</p>
+<p class="chip">자기존중</p>
+<p class="chip">비전</p>
+<p class="chip">꿈</p>
+<p class="chip">아름다움</p>
+<p class="chip">평탄함</p>
+<p class="chip">홀가분함</p>
+<p class="chip">여유</p>
+<p class="chip">평등</p>
+<p class="chip">조화</p>
+<p class="chip">질서</p>
+<p class="chip">평화</p>
+<p class="chip">영적 교감</p>
+<p class="chip">영성</p>
+<p class="chip">성취</p>
+<p class="chip">배움</p>
+<p class="chip">생산</p>
+<p class="chip">성장</p>
+<p class="chip">창조성</p>
+<p class="chip">치유</p>
+<p class="chip">숙달</p>
+<p class="chip">전문성</p>
+<p class="chip">목표</p>
+<p class="chip">가르침</p>
+<p class="chip">자각</p>
+<p class="chip">자기표현</p>
+<p class="chip">쾌락</p>
+<p class="chip">흥분</p>
+<p class="chip">즐거움</p>
+<p class="chip">재미</p>
+<p class="chip">유머</p>
+</div>
+<div class="chips chips-gap">
+<p class="chip chip-b">친밀한 관계</p>
+<p class="chip chip-b">유대</p>
+<p class="chip chip-b">소통</p>
+<p class="chip chip-b">연결</p>
+<p class="chip chip-b">배려</p>
+<p class="chip chip-b">존중</p>
+<p class="chip chip-b">상호성</p>
+<p class="chip chip-b">공감</p>
+<p class="chip chip-b">이해</p>
+<p class="chip chip-b">수용</p>
+<p class="chip chip-b">지지</p>
+<p class="chip chip-b">협력</p>
+<p class="chip chip-b">도움</p>
+<p class="chip chip-b">감사</p>
+<p class="chip chip-b">인정</p>
+<p class="chip chip-b">승인</p>
+<p class="chip chip-b">사랑</p>
+<p class="chip chip-b">애정</p>
+<p class="chip chip-b">관심</p>
+<p class="chip chip-b">호감</p>
+<p class="chip chip-b">우정</p>
+<p class="chip chip-b">가까움</p>
+<p class="chip chip-b">나눔</p>
+<p class="chip chip-b">소속감</p>
+<p class="chip chip-b">공동체</p>
+<p class="chip chip-b">안도</p>
+<p class="chip chip-b">위안</p>
+<p class="chip chip-b">신뢰</p>
+<p class="chip chip-b">확신</p>
+<p class="chip chip-b">정서적 안전</p>
+<p class="chip chip-b">자기 보호</p>
+<p class="chip chip-b">일관성</p>
+<p class="chip chip-b">안정성</p>
+<p class="chip chip-b">정직</p>
+<p class="chip chip-b">진실</p>
+<p class="chip chip-b">예측가능성</p>
+</div>
+<div class="chips chips-gap">
+<p class="chip chip-c">공기</p>
+<p class="chip chip-c">음식</p>
+<p class="chip chip-c">물</p>
+<p class="chip chip-c">주거</p>
+<p class="chip chip-c">휴식</p>
+<p class="chip chip-c">수면</p>
+<p class="chip chip-c">안전</p>
+<p class="chip chip-c">신체적 접촉(스킨쉽)</p>
+<p class="chip chip-c">성적 표현</p>
+<p class="chip chip-c">따뜻함</p>
+<p class="chip chip-c">부드러움</p>
+<p class="chip chip-c">편안함</p>
+<p class="chip chip-c">돌봄을 받음</p>
+<p class="chip chip-c">보호받음</p>
+<p class="chip chip-c">의존(생존과 안전)</p>
+<p class="chip chip-c">애착 형성</p>
+<p class="chip chip-c">자유로운 움직임(이동)</p>
+<p class="chip chip-c">운동</p>
+<p class="chip chip-c">혼자만의 시간과 공간</p>
+<p class="chip chip-c">자기돌봄</p>
+</div>
 <p class="src">※ 감정과 욕구 목록은 한국NVC센터(https://www.krnvc.org)에서 만든 감정욕구 카드에서 참고 및 발췌</p>
 </section>
 <section id="critic-soothe" lang="ko">
@@ -380,6 +764,7 @@ body.ui-on #bar { opacity: 1; }
 <img class="mark" src="assets/lighthouse.png" alt="등대">
 <p class="eyebrow" lang="en">Inner critic</p>
 <h2 class="sub">내면의 방해꾼</h2>
+<hr class="rule">
 <p class="lead">어떻게 다독여서 안심시키고, 버스를 행선지로 이동시킬까요?</p>
 <div class="board"></div>
 <p class="foot">등대학교 7기 · 바다의 빛</p>
@@ -387,33 +772,35 @@ body.ui-on #bar { opacity: 1; }
 </section>
 <section id="inner-supporter" class="intro" lang="ko">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
-<img class="deco" src="assets/scribble.webp" alt="" style="left:1044px;top:79px;width:806px;height:806px">
+<img class="deco breathe" src="assets/scribble.webp" alt="" style="left:1044px;top:79px;width:806px;height:806px">
 <img class="deco" src="assets/supporter.png" alt="내면의 지지자" style="left:1051px;top:86px;width:792px;height:814px">
 <p class="eyebrow-lg" lang="en">Inner supporter</p>
 <h1 class="title-lg">내면의<br>지지자</h1>
-<p class="lede" style="font-size:42px">나에게 힘이 될 마법의 문장 세 가지를 만들어 봅니다.</p>
+<p class="lede">나에게 힘이 될 마법의 문장 세 가지를 만들어 봅니다.</p>
 <p class="foot">등대학교 7기 · 바다의 빛</p>
 <div class="pg"></div>
 </section>
-<section id="supporter-questions" lang="ko" style="padding-top:245px">
+<section id="supporter-questions" lang="ko">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <img class="mark" src="assets/lighthouse.png" alt="등대">
-<img class="deco" src="assets/scribble.webp" alt="" style="left:1462px;top:497px;width:317px;height:317px">
-<img class="deco" src="assets/supporter.png" alt="내면의 지지자" style="left:1462px;top:497px;width:317px;height:325px">
+<img class="deco breathe" src="assets/scribble.webp" alt="" style="left:1470px;top:556px;width:310px;height:310px">
+<img class="deco" src="assets/supporter.png" alt="내면의 지지자" style="left:1473px;top:559px;width:304px;height:313px">
 <p class="eyebrow" lang="en">Inner supporter</p>
 <h2 class="sub">내면의 지지자</h2>
-<div class="qs" style="gap:165px">
-<div class="q fragment" data-fragment-index="1" style="min-height:166px"><p class="num">01</p><p class="qt s56">이렇게 스스로를 수용, 지지하며 27년에 원하는 것을<br>해낸다면 27년 연말에 나는 어떤 모습일까?</p></div>
-<div class="q fragment" data-fragment-index="2" style="min-height:144px"><p class="num">02</p><p class="qt s56">미래의 내가 지금의 나에게 한 마디를 해준다면?</p></div>
+<hr class="rule">
+<div class="qs">
+<div class="q fragment" data-fragment-index="1" style="min-height:300px"><p class="num">01</p><p class="qt s60">이렇게 스스로를 수용, 지지하며 27년에 원하는 것을<br>해낸다면 27년 연말에 나는 어떤 모습일까?</p></div>
+<div class="q q-line fragment" data-fragment-index="2" style="min-height:300px"><p class="num">02</p><p class="qt s60">미래의 내가 지금의 나에게 한 마디를 해준다면?</p></div>
 </div>
 <p class="foot">등대학교 7기 · 바다의 빛</p>
 <div class="pg"></div>
 </section>
-<section id="sharing" lang="ko">
+<section id="sharing" lang="ko" style="padding-top:226px">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <img class="mark" src="assets/lighthouse.png" alt="등대">
 <p class="eyebrow" lang="en">Sharing</p>
 <h2 class="sub">나눔</h2>
+<hr class="rule">
 <div class="fill2">
 <p class="fw2">나는</p>
 <div class="blank2" style="flex-grow:374"></div>
@@ -421,7 +808,7 @@ body.ui-on #bar { opacity: 1; }
 <div class="blank2" style="flex-grow:943"></div>
 <p class="fw2">다.</p>
 </div>
-<div class="fill2" style="margin-top:28px">
+<div class="fill2" style="margin-top:12px">
 <p class="fw2">27년 내가 이루고 싶은 것은</p>
 <div class="blank2"></div>
 </div>
@@ -440,17 +827,18 @@ body.ui-on #bar { opacity: 1; }
 <p class="foot">등대학교 7기 · 바다의 빛</p>
 <div class="pg"></div>
 </section>
-<section id="how-we-share" lang="ko">
+<section id="how-we-share" lang="ko" style="padding-top:214px">
 <img class="bg" src="assets/bg-paper.jpg" alt="">
 <img class="mark" src="assets/lighthouse.png" alt="등대">
 <p class="eyebrow" lang="en">How we share</p>
 <h2 class="sub">나눔 · 진행 방법</h2>
-<div class="qs" style="gap:38px">
-<div class="q q-top"><p class="num num-sm">01</p><p class="qt s44">북극성, 목표</p></div>
-<div class="q q-top"><p class="num num-sm">02</p><div><p class="qt s44">내가 가고 싶은 곳 설정</p><p class="qd">– 나의 방식으로 어떻게 간다.</p><p class="qd">– 그때 받고 싶은 응원, 지지, 도움의 방식을 말한다.</p></div></div>
-<div class="q q-top"><p class="num num-sm">03</p><p class="qt s44">도착하면 무버는 잠시 그 여운을 느낀다.</p></div>
-<div class="q q-top"><p class="num num-sm">04</p><p class="qt s44">그 동안 목격자는 종이에 한 단어, 혹은 짧은 문장을 적는다.<br>(떠오른 것, 해주고 싶은 말)</p></div>
-<div class="q q-top"><p class="num num-sm">05</p><p class="qt s44">작성한 사람부터 가서 눈 맞추며 읽어주고, 전달하고, 돌아온다.<br>마지막 사람은 읽어주고, 전달하고, 허그.</p></div>
+<hr class="rule">
+<div class="qs">
+<div class="q q-top"><p class="num num-sm">01</p><p class="qt s42">북극성, 목표</p></div>
+<div class="q q-top q-line"><p class="num num-sm">02</p><div><p class="qt s42">내가 가고 싶은 곳 설정</p><p class="qd">– 나의 방식으로 어떻게 간다.</p><p class="qd">– 그때 받고 싶은 응원, 지지, 도움의 방식을 말한다.</p></div></div>
+<div class="q q-top q-line"><p class="num num-sm">03</p><p class="qt s42">도착하면 무버는 잠시 그 여운을 느낀다.</p></div>
+<div class="q q-top q-line"><p class="num num-sm">04</p><p class="qt s42">그 동안 목격자는 종이에 한 단어, 혹은 짧은 문장을 적는다.<br>(떠오른 것, 해주고 싶은 말)</p></div>
+<div class="q q-top q-line"><p class="num num-sm">05</p><p class="qt s42">작성한 사람부터 가서 눈 맞추며 읽어주고, 전달하고, 돌아온다.<br>마지막 사람은 읽어주고, 전달하고, 허그.</p></div>
 </div>
 <p class="foot">등대학교 7기 · 바다의 빛</p>
 <div class="pg"></div>
@@ -487,7 +875,7 @@ body.ui-on #bar { opacity: 1; }
     return Object.keys(map).map(Number).sort(function (a, b) { return a - b; }).map(function (k) { return map[k]; });
   });
 
-  var cur = -1, step = 0;
+  var cur = -1, step = 0, leaveTimer;
 
   function setGroup(group, on) {
     group.forEach(function (f) { f.classList.toggle('visible', on); });
@@ -495,10 +883,16 @@ body.ui-on #bar { opacity: 1; }
 
   function go(n, revealed) {
     n = Math.max(0, Math.min(slides.length - 1, n));
+    if (n === cur) return;
     stage.classList.add('no-anim');
+    clearTimeout(leaveTimer);
+    slides.forEach(function (s) { s.classList.remove('is-leaving'); });
     if (cur >= 0) {
-      slides[cur].classList.remove('is-active');
-      slides[cur].setAttribute('aria-hidden', 'true');
+      var old = slides[cur];
+      old.classList.remove('is-active');
+      old.classList.add('is-leaving');
+      old.setAttribute('aria-hidden', 'true');
+      leaveTimer = setTimeout(function () { old.classList.remove('is-leaving'); }, 540);
     }
     cur = n;
     step = revealed ? steps[n].length : 0;
